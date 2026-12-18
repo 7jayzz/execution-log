@@ -1,4 +1,5 @@
 import "./globals.css";
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: { default: "The Execution Log — trading journal", template: "%s · The Execution Log" },
@@ -23,9 +24,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
-        {/* Vercel Web Analytics: cookieless page-view counts, visible only in the Vercel dashboard. */}
-        <script dangerouslySetInnerHTML={{ __html: "window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};" }} />
-        <script defer src="/_vercel/insights/script.js" />
+        <Analytics />
       </body>
     </html>
   );
