@@ -883,6 +883,23 @@ body.is-out .app,body.is-out #drawerHost,body.is-out #tutHost,body.is-out #light
 .px-dl{cursor:ns-resize}
 .px-lined[hidden],.px-planbar[hidden],.px-parts[hidden]{display:none!important}
 .px-xh{stroke:var(--muted);stroke-dasharray:4 4;stroke-width:1;opacity:.8}.px-xh-tag{fill:#2a2f3a}.px-xh-t{fill:#fff;font-size:11px;font-weight:700;font-family:inherit}
+.bt-hero{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:stretch;padding:22px;border-radius:18px;border:1px solid var(--line-2);background:radial-gradient(120% 140% at 100% 0%,var(--accent-soft),transparent 60%),var(--surface);margin-bottom:14px}
+.bt-hero-l{flex:1 1 280px;min-width:0}.bt-h{font-family:var(--display);font-weight:900;font-size:clamp(30px,5vw,44px);line-height:.98;text-transform:uppercase;margin:4px 0 0;letter-spacing:.2px}
+.bt-hero-r{display:grid;grid-template-columns:repeat(3,minmax(110px,1fr));gap:10px;flex:1 1 360px;align-self:center}
+.bt-stat{border:1px solid var(--line-2);border-radius:14px;padding:12px;background:var(--surface-2);display:flex;flex-direction:column;gap:4px;justify-content:center}
+.bt-stat b{font-size:26px;font-family:var(--mono);font-weight:800}.bt-stat small{font-size:13px;color:var(--muted);font-weight:600}
+.bt-goal{flex-direction:row;align-items:center;gap:10px}.bt-ring{width:54px;height:54px;flex:none}
+.bt-lv b{font-family:var(--display);font-size:22px;text-transform:uppercase}.bt-bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden}.bt-bar i{display:block;height:100%;background:var(--accent)}
+.bt-grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;margin-bottom:14px;align-items:start}@media (max-width:820px){.bt-grid2,.bt-hero-r{grid-template-columns:1fr}.bt-hero-r{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.bt-hero-r{grid-template-columns:1fr 1fr}.bt-lv{grid-column:1/-1}}
+.bt-chal{border-color:var(--accent);background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--surface)}
+.bt-chal-b{display:flex;gap:12px;align-items:center;margin:4px 0 10px}.bt-chal-sym{font-family:var(--display);font-weight:900;font-size:26px;padding:8px 12px;border-radius:12px;background:var(--accent);color:var(--accent-ink)}
+.bt-goalbox{border:1px dashed var(--accent);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.bt-won{color:var(--win);font-weight:700;margin:0 0 10px}
+.bt-heat{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,13px);grid-auto-columns:13px;gap:4px;margin-top:14px;overflow-x:auto;padding:2px}
+.bt-c{display:block;width:13px;height:13px;border-radius:3px;background:var(--line)}.bt-c.l1{background:color-mix(in srgb,var(--accent) 30%,var(--line))}.bt-c.l2{background:color-mix(in srgb,var(--accent) 55%,var(--line))}.bt-c.l3{background:color-mix(in srgb,var(--accent) 80%,var(--line))}.bt-c.l4{background:var(--accent)}.bt-c.now{outline:2px solid var(--ink);outline-offset:-1px}
+.bt-heat-k{margin-top:6px}.bt-k{margin-top:4px}
+#btPage #pxBox .px-chart{min-height:460px}
 body.px-fs{overflow:hidden}#pxBox.px-full{position:fixed;inset:0;z-index:60;margin:0;border-radius:0;overflow:auto;background:var(--bg,var(--surface));padding:14px 18px}
 #pxBox.px-full .px-sess,#pxBox.px-full .lib-row,#pxBox.px-full>.hint{display:none}
 .px-menu{position:absolute;z-index:6;min-width:250px;background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:6px;box-shadow:0 14px 40px rgba(0,0,0,.35);display:flex;flex-direction:column}
@@ -957,6 +974,7 @@ body.booting .page{display:none}
       <button type="button" data-view="goals" data-i18n-title="goals"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span data-i18n="goals">Goals</span></button>
       <button type="button" data-view="notes" data-i18n-title="navNotes"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg><span data-i18n="navNotes">Notes</span></button>
       <button type="button" data-view="insights" data-i18n-title="navInsights"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span data-i18n="navInsights">Insights</span><i class="nav-tier pro">PRO</i></button>
+      <button type="button" data-view="backtest" title="Backtest"><svg viewBox="0 0 24 24"><path d="M7 4v16M17 4v16"/><rect x="4.5" y="7" width="5" height="8" rx="1"/><rect x="14.5" y="9" width="5" height="6" rx="1"/></svg><span>Backtest</span></button>
       <button type="button" data-view="elite" data-i18n-title="navElite"><svg viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg><span data-i18n="navElite">Tools</span><i class="nav-tier elite">ELITE</i></button>
     </nav>
     <div class="side-foot">
@@ -1076,6 +1094,7 @@ body.booting .page{display:none}
     <section class="page" data-page="notes" hidden><div id="notesPage"></div></section>
     <section class="page" data-page="insights" hidden><div id="insightsPage"></div></section>
     <section class="page" data-page="elite" hidden><div id="elitePage"></div></section>
+    <section class="page" data-page="backtest" hidden><div id="btPage"></div></section>
   </main>
 </div>
 
@@ -1176,7 +1195,7 @@ const LOCALES = { en:"en-GB", es:"es-ES", pt:"pt-BR", fr:"fr-FR", de:"de-DE", it
 let lang = (() => { let saved = null; try { saved = localStorage.getItem("tel-lang"); } catch {}
   if (saved && I18N[saved]) return saved; const nav = ((navigator.language || "en") + "").slice(0,2).toLowerCase(); return I18N[nav] ? nav : "en"; })();
 const LOC = () => LOCALES[lang] || "en-GB";
-Object.assign(I18N.en, {
+Object.assign(I18N.en, { navBacktest: "Backtest",
   nEmailOnD: "The same reminders, sent to {email} at your chosen time. Every email has a link to turn them off.",
   nEmailOnToast: "Email reminders are on.", nEmailOffToast: "Email reminders are off.",
   a2hsH: "Put The Execution Log on your home screen",
@@ -2043,14 +2062,14 @@ function renderSetProfile(body){
 }
 
 /* ---------- Views & recent ---------- */
-const VIEWS = { dashboard: "navDash", trades: "navTrades", analytics: "navAnalytics", goals: "goals", notes: "navNotes", insights: "navInsights", elite: "navElite", settings: "settings" };
+const VIEWS = { dashboard: "navDash", trades: "navTrades", analytics: "navAnalytics", goals: "goals", notes: "navNotes", insights: "navInsights", elite: "navElite", backtest: "navBacktest", settings: "settings" };
 function setView(v, push = true){
   if (!VIEWS[v]) v = "dashboard"; state.view = v;
   document.querySelectorAll(".page").forEach(p => p.hidden = p.dataset.page !== v);
   document.querySelectorAll(".nav button").forEach(b => b.dataset.view === v ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   $("#pageTitle").textContent = t(VIEWS[v]); renderGreet(); renderGuideBtn();
   v === "settings" ? $("#setBtn").setAttribute("aria-current", "page") : $("#setBtn").removeAttribute("aria-current");
-  renderSettings(); if (v === "notes") renderNotes(); else flushNote(); if (v === "insights") renderInsights(); if (v === "elite"){ const eh = $("#elitePage"); if (eh) eh.dataset.built = ""; renderElite(); }
+  renderSettings(); if (v === "notes") renderNotes(); else flushNote(); if (v === "insights") renderInsights(); if (v === "elite"){ const eh = $("#elitePage"); if (eh) eh.dataset.built = ""; renderElite(); } if (v === "backtest") renderBacktest();
   if (push){ try { if (location.hash !== "#" + v) location.hash = v; } catch {} }
   try { window.scrollTo({ top: 0 }); } catch {}
 }
@@ -2207,7 +2226,7 @@ const GUIDES = {
     { sel: "#rpHow", title: "Get the candles", body: "Replay needs a candles file for that symbol and day. This guide shows how to export one for free from MT5, MT4 or TradingView in under a minute." },
     { sel: "#rpChart", title: "Replay it", body: "Press Play and watch the trade unfold candle by candle, with your entry, stop and target drawn on. Drag to move, scroll or pinch to zoom, and switch timeframes at the top." },
     { sel: "#mcRun", tier: "elite", title: "Monte Carlo", body: "Shuffles your real results 1,000 times to show the range of outcomes over your next trades, and how likely you are to hit a drawdown limit." },
-    { sel: "#pxBox", tier: "elite", title: "Practice trading", body: "Load candles, pick any past date and trade it candle by candle with the future hidden. Place buys and sells with a stop and target, manage them, and save the session to carry on later." },
+    { sel: "[data-go-bt]", tier: "elite", title: "Practice trading", body: "Practice trading has its own Backtest screen now: trade any past date candle by candle, with a daily challenge, a practice streak and levels to climb." },
         { sel: "#eliteRep", tier: "elite", title: "Premium reports", body: "Build a PDF with exactly the sections you want, including your challenge status and an AI-written summary." }
   ] },
   settings: { name: "Settings", tier: "pro", steps: [
@@ -3561,6 +3580,109 @@ function renderPrecheck(j, { sym, setup, bal, a, close, plan, dir }){
     if (await saveNote(id, { kind: "note", title: `Chart check: ${(sym || "").toUpperCase()} · ${fmtDate(localToday())}`, body: text, tpl: "", pinned: false, created: now, updated: now }) !== false) toast("Saved to Notes"); };
 }
 
+/* ---------- Backtest screen: practice trading with a daily habit loop ---------- */
+const PX_BOX_HTML = () => `    <section class="panel" id="pxBox"><div class="panel-head"><h2>🎯 Practice trading</h2><span class="label">Manual backtest · candle by candle</span></div>
+      <p class="hint" style="margin:0 0 10px">Go back to any date and trade it as if it were live. Future candles stay hidden until you step forward. Place buys and sells with a stop and target, manage them as price moves, and see your results. It's the fastest way to test a strategy by hand and build screen time.</p>
+      <div class="actions"><label class="btn small"><input type="file" id="pxFile" accept=".csv,.txt" class="sr">📂 Choose candles file</label><button type="button" class="btn small" id="pxUseRp">Use Trade Replay's candles</button><button type="button" class="btn small" id="pxHow">📘 How to get candles</button><span class="hint" id="pxData"></span></div>
+      <div class="lib-row" data-lib="px"></div>
+      <div id="pxSessions"></div>
+      <div id="pxSetup" hidden>
+        <div class="fgrid bt-grid"><div class="f"><label for="pxTf">Timeframe</label><select id="pxTf" class="ctl"></select></div>
+          <div class="f"><label for="pxDate">Start trading from</label><select id="pxDate" class="ctl"></select></div>
+          <div class="f"><label for="pxTime">at</label><select id="pxTime" class="ctl"></select></div>
+          <div class="f"><label for="pxBal">Starting balance</label><input id="pxBal" class="ctl" type="number" step="any" value="10000"></div></div>
+        <div class="actions"><button type="button" class="btn primary" id="pxGo">Start session here</button></div>
+      </div>
+      <div id="pxLive" hidden>
+        <div class="actions px-ctl"><button type="button" class="btn small" id="pxPlay">▶ Play</button><button type="button" class="btn small" id="pxUndo" title="Undo (Ctrl/Cmd+Z): steps back a candle, a trade or a drawing" disabled>↶ Undo</button><button type="button" class="btn small" id="pxRedo" title="Redo (Ctrl/Cmd+Shift+Z or Ctrl+Y)" disabled>↷ Redo</button><button type="button" class="btn small" id="pxBackC" title="Back one candle (Backspace). Works any time, even after you come back to a saved session.">◀ 1 candle</button><button type="button" class="btn small" id="pxNext" title="Next candle (→ key when the chart is selected)">Next candle ▶</button><button type="button" class="btn small" id="pxNext10">+10 ▶▶</button>
+          <select id="pxSpeed" class="ctl" aria-label="Speed"><option value="700">Slow</option><option value="350" selected>Normal</option><option value="120">Fast</option></select>
+          <button type="button" class="btn small" id="pxOut" aria-label="Zoom out">−</button><button type="button" class="btn small" id="pxIn" aria-label="Zoom in">+</button>
+          <span class="px-tools" id="pxTools" role="group" aria-label="Drawing tools"><button type="button" data-tool="h" aria-pressed="false" title="Level: then click the chart">— Level</button><button type="button" data-tool="t" aria-pressed="false" title="Trend line: drag from one point to another">╱ Trend</button><button type="button" data-tool="r" aria-pressed="false" title="Zone: drag a box over an area">▭ Zone</button><button type="button" data-tool="v" aria-pressed="false" title="Time line: click a candle">│ Time</button></span><button type="button" class="btn small" id="pxClearL">Clear drawings</button><button type="button" class="btn small" id="pxGoBtn" title="Jump to a day and time (G)">📅 Go to</button><button type="button" class="btn small" id="pxFsBtn" title="Full screen (F)">⛶ Full screen</button><button type="button" class="btn small" id="pxResetV" title="Reset chart view (Alt+R). Right-click the chart for more.">↺ Reset view</button>
+          <span class="px-tfs" id="pxTfs" role="group" aria-label="Timeframe">${[1, 5, 15, 30, 60, 240].map(m => `<button type="button" data-ptf="${m}">${m < 60 ? m + "m" : m / 60 + "h"}</button>`).join("")}</span><span class="px-tick num" id="pxTick"></span><span class="hint" id="pxPosTxt"></span></div>
+        <div class="px-hud" id="pxHud"></div>
+        <div class="px-lined" id="pxGoBox" hidden></div><div class="px-lined" id="pxLineEd" hidden></div><div class="px-stage"><div id="pxChart" class="px-chart" tabindex="0" aria-label="Practice chart. Drag to scroll back, scroll to zoom. Right arrow for the next candle, space to play or pause."></div><div id="pxFx" class="px-fx" aria-live="polite"></div><div class="px-float"><button type="button" class="btn small" id="pxAutoY" hidden title="Fit the price scale to the candles again (or double-click the chart)">⤢ Auto scale</button><button type="button" class="btn small" id="pxLatest" hidden>⏩ Back to now</button></div></div>
+        <div class="px-ticket">
+          <div class="fgrid bt-grid"><div class="f"><label for="pxRisk">Risk per trade (%)</label><input id="pxRisk" class="ctl" type="number" step="any" value="1"><div class="px-quick" data-for="pxRisk">${[0.5, 1, 2].map(v => `<button type="button" data-v="${v}">${v}%</button>`).join("")}</div></div>
+            <div class="f"><label for="pxStopT">Stop loss</label><select id="pxStopT" class="ctl"><option value="atr">× ATR(14)</option><option value="pts">Price distance</option></select></div>
+            <div class="f"><label for="pxStopV">Stop size</label><input id="pxStopV" class="ctl" type="number" step="any" value="1.5"></div>
+            <div class="f"><label for="pxRR">Target (R, empty for none)</label><input id="pxRR" class="ctl" type="number" step="any" value="2"><div class="px-quick" data-for="pxRR">${[["1", "1R"], ["2", "2R"], ["3", "3R"], ["", "None"]].map(([v, l]) => `<button type="button" data-v="${v}">${l}</button>`).join("")}</div></div>
+            <div class="f px-tpmode"><label>Take profit</label><div class="px-quick" id="pxTpMode"><button type="button" data-m="one">One target</button><button type="button" data-m="part">Partials (TP1 · TP2 · TP3)</button></div></div>
+            <div class="px-parts" id="pxParts" hidden>
+              ${[[1, 1, 50, true], [2, 2, 25, true], [3, 3, 25, false]].map(([n, r, f, on]) => `<div class="px-part"><label class="check"><input type="checkbox" data-tpon="${n}" ${on ? "checked" : ""} ${n === 1 ? "disabled" : ""}><span><b>TP${n}</b></span></label><label>at <input class="ctl" type="number" step="any" min="0.1" data-tpr="${n}" value="${r}"> R</label><label>close <input class="ctl" type="number" step="1" min="1" max="100" data-tpf="${n}" value="${f}"> %</label></div>`).join("")}
+              <label class="check"><input type="checkbox" id="pxRunner"><span>Leave a runner (whatever's left has no target, so it rides until your stop or you close it)</span></label>
+              <label class="check"><input type="checkbox" id="pxBeTp1" checked><span>Move stop to breakeven when TP1 hits</span></label>
+              <p class="hint" id="pxPartsTxt"></p>
+            </div>
+            <div class="f"><label for="pxSpread">Spread (price)</label><input id="pxSpread" class="ctl" type="number" step="any" value="0"></div></div>
+          <label class="check px-planm"><input type="checkbox" id="pxPlanMode"><span>Set stop and target on the chart before placing (drag them like TradingView)</span></label>
+          <div class="px-planbar" id="pxPlanBar" hidden></div>
+          <div class="px-trade"><button type="button" class="px-big px-sell" id="pxSell"><span>SELL</span><b class="num" id="pxSellP"></b></button><button type="button" class="px-big px-buy" id="pxBuy"><span>BUY</span><b class="num" id="pxBuyP"></b></button></div><p class="hint px-prev" id="pxPrev"></p>
+        </div>
+        <div id="pxPos"></div><div id="pxStats"></div>
+        <div class="actions"><button type="button" class="btn small" id="pxSave">💾 Save session</button><span class="hint px-saved" id="pxSaved"></span><button type="button" class="btn small" id="pxNote">Save results to Notes</button><button type="button" class="btn small" id="pxCsv">Download trades (CSV)</button><button type="button" class="btn small danger" id="pxReset">New session</button></div>
+      </div></section>`;
+const BT_LEVELS = [[0, "Rookie"], [25, "Apprentice"], [100, "Disciplined"], [250, "Consistent"], [500, "Professional"], [1000, "Master"]];
+const btDayKey = ts => { const d = new Date(ts); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const btSeed = str => { let h = 2166136261; for (const ch of str){ h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+function btActivity(){
+  const days = {}, all = [];
+  (state.practice || []).forEach(s => (s.done || []).forEach(x => { const d = x.day || btDayKey(s.saved || s.created || Date.now()); days[d] = (days[d] || 0) + 1; all.push(x); }));
+  if (px.sid && !(state.practice || []).some(s => s.id === px.sid)) (px.done || []).forEach(x => { const d = x.day || localToday(); days[d] = (days[d] || 0) + 1; all.push(x); });
+  return { days, all };
+}
+function btStreak(days){ let n = 0; const d = new Date(); if (!days[localToday()]) d.setDate(d.getDate() - 1);
+  while (days[btDayKey(d.getTime())]){ n++; d.setDate(d.getDate() - 1); } return n; }
+function renderBacktest(){
+  const host = $("#btPage"); if (!host || state.view !== "backtest") return;
+  if (!host.dataset.built){ host.innerHTML = `<div id="btHub"></div>${PX_BOX_HTML()}`; host.dataset.built = "1"; bindPractice(); libChanged(); }
+  renderBtHub();
+}
+function renderBtHub(){
+  const box = $("#btHub"); if (!box) return;
+  const { days, all } = btActivity(), today = localToday(), done = days[today] || 0, goal = +state.settings?.btGoal || 10, streak = btStreak(days);
+  const n = all.length, w = all.filter(x => x.R > 0).length, net = all.reduce((q, x) => q + (+x.R || 0), 0), avg = n ? net / n : 0;
+  const best = (state.practice || []).reduce((m, s) => Math.max(m, +s.netR || -1e9), -1e9);
+  const li = BT_LEVELS.reduce((k, l, i) => n >= l[0] ? i : k, 0), lv = BT_LEVELS[li], nx = BT_LEVELS[li + 1];
+  const lvPct = nx ? Math.round((n - lv[0]) / (nx[0] - lv[0]) * 100) : 100, gPct = Math.min(100, Math.round(done / goal * 100));
+  // 12 weeks, Monday first
+  const start = new Date(); start.setDate(start.getDate() - 83 - ((start.getDay() + 6) % 7)); const cells = [];
+  for (let i = 0; i < 84 + ((new Date().getDay() + 6) % 7) + 1; i++){ const d = new Date(start); d.setDate(start.getDate() + i); const k = btDayKey(d.getTime()), c = days[k] || 0;
+    cells.push(`<i class="bt-c l${c ? Math.min(4, Math.ceil(c / Math.max(1, goal / 4))) : 0}${k === today ? " now" : ""}" title="${esc(fmtDate(k))}: ${c} practice trade${c === 1 ? "" : "s"}"></i>`); }
+  const ring = `<svg viewBox="0 0 42 42" class="bt-ring"><circle cx="21" cy="21" r="17" fill="none" stroke="var(--line-2)" stroke-width="5"/><circle cx="21" cy="21" r="17" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(gPct / 100 * 106.8).toFixed(1)} 106.8" transform="rotate(-90 21 21)"/></svg>`;
+  const msg = done >= goal ? "Goal smashed today. Come back tomorrow to keep the streak 🔥" : done ? `${goal - done} more to hit today's goal` : streak ? `Practise today to keep your ${streak}-day streak alive` : "Start a streak today. Ten practice trades, about 15 minutes.";
+  box.innerHTML = `<section class="bt-hero">
+      <div class="bt-hero-l"><span class="label">Backtest</span><h2 class="bt-h">Sharpen the edge.<br>Every day.</h2><p class="hint" style="margin:6px 0 0">${esc(msg)}</p>
+        <div class="actions" style="margin-top:12px"><button type="button" class="btn primary" id="btGoPx">${done ? "Keep practising" : "Start today's practice"}</button><button type="button" class="btn" id="btGoal">Daily goal: ${goal} trades</button></div></div>
+      <div class="bt-hero-r">
+        <div class="bt-stat bt-goal">${ring}<div><span class="label">Today</span><b class="num">${done}<small>/${goal}</small></b></div></div>
+        <div class="bt-stat"><span class="label">Streak</span><b class="num">${streak ? "🔥 " : ""}${streak}<small> day${streak === 1 ? "" : "s"}</small></b></div>
+        <div class="bt-stat bt-lv"><span class="label">Level</span><b>${esc(lv[1])}</b><div class="bt-bar"><i style="width:${lvPct}%"></i></div><span class="hint">${nx ? `${nx[0] - n} trades to ${esc(nx[1])}` : "Top level reached"}</span></div>
+      </div></section>
+    <div class="bt-grid2">
+      <section class="panel bt-chal" id="btChal"><div class="panel-head"><h2>⚡ Daily challenge</h2><span class="label">New every day</span></div><p class="hint">Loading…</p></section>
+      <section class="panel"><div class="panel-head"><h2>Your practice</h2><span class="label">All sessions</span></div>
+        <div class="kgrid bt-k"><div class="ms"><span class="label">Trades</span><span class="v num">${n}</span></div><div class="ms"><span class="label">Win rate</span><span class="v num">${n ? Math.round(w / n * 100) + "%" : "—"}</span></div>
+          <div class="ms"><span class="label">Avg R</span><span class="v num ${cls(avg)}">${n ? (avg >= 0 ? "+" : "") + avg.toFixed(2) + "R" : "—"}</span></div><div class="ms"><span class="label">Best session</span><span class="v num ${best > 0 ? "pos" : ""}">${best > -1e9 ? (best >= 0 ? "+" : "") + best.toFixed(1) + "R" : "—"}</span></div></div>
+        <div class="bt-heat" aria-label="Practice days, last 12 weeks">${cells.join("")}</div><div class="hint bt-heat-k">Last 12 weeks · darker = more practice</div></section>
+    </div>`;
+  $("#btGoPx").onclick = () => $("#pxBox")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  $("#btGoal").onclick = async () => { const nv = { 5: 10, 10: 20, 20: 5 }[goal] || 10; state.settings = { ...state.settings, btGoal: nv }; if (state.mode === "live" && !state.readOnly) await saveCfg({ btGoal: nv }); renderBtHub(); };
+  btChallenge();
+}
+async function btChallenge(){
+  const el = $("#btChal"); if (!el) return; const head = el.querySelector(".panel-head").outerHTML, ls = await candleLib.list();
+  if (!ls.length){ el.innerHTML = head + `<p class="hint">Load a candles file in Practice trading below and you'll get a fresh challenge here every day: a random date from your own data, with a goal to beat.</p>`; return; }
+  const today = localToday(), seed = btSeed(today), pick = ls[seed % ls.length], rec = await candleLib.get(pick.sym); if (!rec?.cs?.length) return;
+  const ds = [...new Set(rec.cs.map(c => c.d))], use = ds.length > 8 ? ds.slice(3, -3) : ds, day = use[(seed >>> 7) % use.length];
+  const ts = rec.cs.filter(c => c.d === day).map(c => c.t), tm = ts.find(t => t >= "08:00") || ts[0], key = day + " " + tm;
+  const mine = (state.practice || []).filter(s => s.from === key), win = mine.find(s => (+s.netR || 0) >= 2 && (+s.trades || 0) <= 10), tried = mine.length;
+  el.innerHTML = head + `<div class="bt-chal-b"><div class="bt-chal-sym">${esc(rec.sym)}</div><div><b>${esc(fmtDate(day))}</b> from <b>${esc(tm)}</b><br><span class="hint">Trade it like it's live. Future candles stay hidden.</span></div></div>
+    <div class="bt-goalbox"><span class="label">Goal</span><b>Finish +2R or better in 10 trades or fewer</b><span class="hint">Follow your own rules. No forcing.</span></div>
+    ${win ? `<p class="bt-won">✅ Challenge beaten today with ${(+win.netR).toFixed(1)}R. See you tomorrow.</p>` : tried ? `<p class="hint">You've had a go (${tried === 1 ? "1 attempt" : tried + " attempts"}). Best: ${Math.max(...mine.map(s => +s.netR || 0)).toFixed(1)}R. Have another go.</p>` : ""}
+    <div class="actions"><button type="button" class="btn primary" id="btChalGo">${win ? "Play it again" : tried ? "Try again" : "Start challenge"}</button></div>`;
+  $("#btChalGo").onclick = () => { if (typeof pxAllowed === "function" && !pxAllowed()) return; pxLoad(rec.cs, rec.sym, rec.name); pxStart(key); px.sname = `⚡ Daily challenge · ${rec.sym} · ${fmtDate(day)}`; pxDirty(); $("#pxBox")?.scrollIntoView({ behavior: "smooth", block: "start" }); };
+}
+
 function pickShotTrade(){
   if (!hasTier("elite")){ const out = $("#coachOut"); if (out){ out.innerHTML = `<p class="hint" style="margin:0 0 10px">Screenshot reviews are part of Elite. Your coach looks at your chart screenshot and tells you what it sees: entry location, stop placement, structure and what to improve.</p><button type="button" class="btn small primary" data-upgrade>${HOSTED ? "Upgrade to Elite" : "Preview plans"}</button>`; bindUpgrade(out); } return; }
   const list = sorted().filter(x => shotsOf(x).length).reverse().slice(0, 40);
@@ -4443,7 +4565,7 @@ function pxClose(p, price, why){ const c = pxNow(), size = p.size ?? 1, Rr = ((p
   // A trade that took partials adds what's left to what it already banked.
   const R = (p.realR || 0) + Rr, pnl = (p.realPnl || 0) + pnlR;
   px.pos = px.pos.filter(q => q !== p); px.bal += pnlR; px.peak = Math.max(px.peak, px.bal); px.dd = Math.max(px.dd, (px.peak - px.bal) / px.peak);
-  px.done.push({ ...p, exit: price, exitKey: c.d + " " + c.t, R, pnl, why: p.realR && why === "Breakeven" ? "Breakeven after TP1" : why }); pxFx(R, pnl, why); }
+  px.done.push({ ...p, day: localToday(), exit: price, exitKey: c.d + " " + c.t, R, pnl, why: p.realR && why === "Breakeven" ? "Breakeven after TP1" : why }); pxFx(R, pnl, why); }
 // The fun bits: a result pop-up over the chart, confetti on wins, and badges as you go.
 const PX_BADGES = [["first", "🚀", "First trade", d => d.length >= 1], ["win", "✅", "First win", d => d.some(x => x.R > 0)], ["sniper", "🎯", "Sniper: 3 targets hit", d => d.filter(x => x.why === "Target").length >= 3],
   ["streak3", "🔥", "On fire: 3 wins in a row", () => pxStreak() >= 3], ["streak5", "☄️", "Unstoppable: 5 wins in a row", () => pxStreak() >= 5], ["ten", "💪", "10 trades done", d => d.length >= 10],
@@ -4694,7 +4816,7 @@ function pxSessionDoc(){ const c = pxNow(); if (!c || !px.sid) return null; cons
 async function pxSaveSession(quiet){ const rec = pxSessionDoc(); if (!rec) return; clearTimeout(px.autoT);
   state.practice = [{ id: px.sid, ...rec }, ...state.practice.filter(s => s.id !== px.sid)];
   if (state.mode === "live" && !state.readOnly){ try { await col.doc(px.sid).set(rec); } catch (e){ if (!quiet) handleWriteError(e); return; } }
-  px.savedAt = Date.now(); pxSaveMark(); pxSessionsRender(); if (!quiet) toast("Session saved. Pick it from Your practice sessions any time to carry on."); }
+  px.savedAt = Date.now(); pxSaveMark(); pxSessionsRender(); if (state.view === "backtest") renderBtHub(); if (!quiet) toast("Session saved. Pick it from Your practice sessions any time to carry on."); }
 const pxDirty = () => { if (!px.sid || !px.active) return; clearTimeout(px.autoT); px.autoT = setTimeout(() => pxSaveSession(true), 3000); pxSaveMark(true); };
 const pxSaveMark = pending => { const el = $("#pxSaved"); if (el) el.textContent = pending ? "Saving…" : px.savedAt ? "✓ Saved" : ""; };
 async function pxContinue(id){ const s = state.practice.find(x => x.id === id); if (!s) return;
@@ -4820,7 +4942,7 @@ function bindPractice(){
   if (window.ResizeObserver){ const ro = new ResizeObserver(() => { if (!$("#pxLive")?.hidden) pxDraw(); }); ro.observe($("#pxBox")); }
 }
 // Local test hook only (never on the live site).
-if (/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) window.__telPlan = { isFree: () => isFree(), tier: () => tier(), freeCount: () => freeTradesThisMonth(), save: (i, r) => saveTrade(i, r), acctLimit: () => ACCT_LIMIT(), view: v => setView(v), state: () => state, precheck: () => openPrecheck(), setSample: fn => { sampleFn = fn; } };
+if (/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) window.__telPlan = { bt: { candleLib, state, libChanged, renderBtHub, px }, isFree: () => isFree(), tier: () => tier(), freeCount: () => freeTradesThisMonth(), save: (i, r) => saveTrade(i, r), acctLimit: () => ACCT_LIMIT(), view: v => setView(v), state: () => state, precheck: () => openPrecheck(), setSample: fn => { sampleFn = fn; } };
 if (/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) window.__telBt = { parseCandles, resample, runBacktest, btSeries, btDefaults, btState, condAt, cleanConds, optParams, px, get settings(){ return state.settings; } };
 function btApply(cs, sym, label){ btState.base = cs; btState.sym = sym || null; const days = new Set(cs.map(c => c.d)).size;
   if ($("#btData")) $("#btData").innerHTML = `<span class="hint">${esc(label || btState.sym || "Candles")} · ${cs.length.toLocaleString()} candles · ${days} day${days === 1 ? "" : "s"} · ${baseTf(cs)}-minute</span>`; }
@@ -5174,46 +5296,9 @@ function renderElite(){
       <div id="rpChart" class="rp-chart"><p class="hint">Pick a trade and load the candles for that symbol.</p></div>
       <div id="rpInfo"></div>
       <div id="rpSaved"></div></section>
-    <section class="panel" id="pxBox"><div class="panel-head"><h2>🎯 Practice trading</h2><span class="label">Manual backtest · candle by candle</span></div>
-      <p class="hint" style="margin:0 0 10px">Go back to any date and trade it as if it were live. Future candles stay hidden until you step forward. Place buys and sells with a stop and target, manage them as price moves, and see your results. It's the fastest way to test a strategy by hand and build screen time.</p>
-      <div class="actions"><label class="btn small"><input type="file" id="pxFile" accept=".csv,.txt" class="sr">📂 Choose candles file</label><button type="button" class="btn small" id="pxUseRp">Use Trade Replay's candles</button><button type="button" class="btn small" id="pxHow">📘 How to get candles</button><span class="hint" id="pxData"></span></div>
-      <div class="lib-row" data-lib="px"></div>
-      <div id="pxSessions"></div>
-      <div id="pxSetup" hidden>
-        <div class="fgrid bt-grid"><div class="f"><label for="pxTf">Timeframe</label><select id="pxTf" class="ctl"></select></div>
-          <div class="f"><label for="pxDate">Start trading from</label><select id="pxDate" class="ctl"></select></div>
-          <div class="f"><label for="pxTime">at</label><select id="pxTime" class="ctl"></select></div>
-          <div class="f"><label for="pxBal">Starting balance</label><input id="pxBal" class="ctl" type="number" step="any" value="10000"></div></div>
-        <div class="actions"><button type="button" class="btn primary" id="pxGo">Start session here</button></div>
-      </div>
-      <div id="pxLive" hidden>
-        <div class="actions px-ctl"><button type="button" class="btn small" id="pxPlay">▶ Play</button><button type="button" class="btn small" id="pxUndo" title="Undo (Ctrl/Cmd+Z): steps back a candle, a trade or a drawing" disabled>↶ Undo</button><button type="button" class="btn small" id="pxRedo" title="Redo (Ctrl/Cmd+Shift+Z or Ctrl+Y)" disabled>↷ Redo</button><button type="button" class="btn small" id="pxBackC" title="Back one candle (Backspace). Works any time, even after you come back to a saved session.">◀ 1 candle</button><button type="button" class="btn small" id="pxNext" title="Next candle (→ key when the chart is selected)">Next candle ▶</button><button type="button" class="btn small" id="pxNext10">+10 ▶▶</button>
-          <select id="pxSpeed" class="ctl" aria-label="Speed"><option value="700">Slow</option><option value="350" selected>Normal</option><option value="120">Fast</option></select>
-          <button type="button" class="btn small" id="pxOut" aria-label="Zoom out">−</button><button type="button" class="btn small" id="pxIn" aria-label="Zoom in">+</button>
-          <span class="px-tools" id="pxTools" role="group" aria-label="Drawing tools"><button type="button" data-tool="h" aria-pressed="false" title="Level: then click the chart">— Level</button><button type="button" data-tool="t" aria-pressed="false" title="Trend line: drag from one point to another">╱ Trend</button><button type="button" data-tool="r" aria-pressed="false" title="Zone: drag a box over an area">▭ Zone</button><button type="button" data-tool="v" aria-pressed="false" title="Time line: click a candle">│ Time</button></span><button type="button" class="btn small" id="pxClearL">Clear drawings</button><button type="button" class="btn small" id="pxGoBtn" title="Jump to a day and time (G)">📅 Go to</button><button type="button" class="btn small" id="pxFsBtn" title="Full screen (F)">⛶ Full screen</button><button type="button" class="btn small" id="pxResetV" title="Reset chart view (Alt+R). Right-click the chart for more.">↺ Reset view</button>
-          <span class="px-tfs" id="pxTfs" role="group" aria-label="Timeframe">${[1, 5, 15, 30, 60, 240].map(m => `<button type="button" data-ptf="${m}">${m < 60 ? m + "m" : m / 60 + "h"}</button>`).join("")}</span><span class="px-tick num" id="pxTick"></span><span class="hint" id="pxPosTxt"></span></div>
-        <div class="px-hud" id="pxHud"></div>
-        <div class="px-lined" id="pxGoBox" hidden></div><div class="px-lined" id="pxLineEd" hidden></div><div class="px-stage"><div id="pxChart" class="px-chart" tabindex="0" aria-label="Practice chart. Drag to scroll back, scroll to zoom. Right arrow for the next candle, space to play or pause."></div><div id="pxFx" class="px-fx" aria-live="polite"></div><div class="px-float"><button type="button" class="btn small" id="pxAutoY" hidden title="Fit the price scale to the candles again (or double-click the chart)">⤢ Auto scale</button><button type="button" class="btn small" id="pxLatest" hidden>⏩ Back to now</button></div></div>
-        <div class="px-ticket">
-          <div class="fgrid bt-grid"><div class="f"><label for="pxRisk">Risk per trade (%)</label><input id="pxRisk" class="ctl" type="number" step="any" value="1"><div class="px-quick" data-for="pxRisk">${[0.5, 1, 2].map(v => `<button type="button" data-v="${v}">${v}%</button>`).join("")}</div></div>
-            <div class="f"><label for="pxStopT">Stop loss</label><select id="pxStopT" class="ctl"><option value="atr">× ATR(14)</option><option value="pts">Price distance</option></select></div>
-            <div class="f"><label for="pxStopV">Stop size</label><input id="pxStopV" class="ctl" type="number" step="any" value="1.5"></div>
-            <div class="f"><label for="pxRR">Target (R, empty for none)</label><input id="pxRR" class="ctl" type="number" step="any" value="2"><div class="px-quick" data-for="pxRR">${[["1", "1R"], ["2", "2R"], ["3", "3R"], ["", "None"]].map(([v, l]) => `<button type="button" data-v="${v}">${l}</button>`).join("")}</div></div>
-            <div class="f px-tpmode"><label>Take profit</label><div class="px-quick" id="pxTpMode"><button type="button" data-m="one">One target</button><button type="button" data-m="part">Partials (TP1 · TP2 · TP3)</button></div></div>
-            <div class="px-parts" id="pxParts" hidden>
-              ${[[1, 1, 50, true], [2, 2, 25, true], [3, 3, 25, false]].map(([n, r, f, on]) => `<div class="px-part"><label class="check"><input type="checkbox" data-tpon="${n}" ${on ? "checked" : ""} ${n === 1 ? "disabled" : ""}><span><b>TP${n}</b></span></label><label>at <input class="ctl" type="number" step="any" min="0.1" data-tpr="${n}" value="${r}"> R</label><label>close <input class="ctl" type="number" step="1" min="1" max="100" data-tpf="${n}" value="${f}"> %</label></div>`).join("")}
-              <label class="check"><input type="checkbox" id="pxRunner"><span>Leave a runner (whatever's left has no target, so it rides until your stop or you close it)</span></label>
-              <label class="check"><input type="checkbox" id="pxBeTp1" checked><span>Move stop to breakeven when TP1 hits</span></label>
-              <p class="hint" id="pxPartsTxt"></p>
-            </div>
-            <div class="f"><label for="pxSpread">Spread (price)</label><input id="pxSpread" class="ctl" type="number" step="any" value="0"></div></div>
-          <label class="check px-planm"><input type="checkbox" id="pxPlanMode"><span>Set stop and target on the chart before placing (drag them like TradingView)</span></label>
-          <div class="px-planbar" id="pxPlanBar" hidden></div>
-          <div class="px-trade"><button type="button" class="px-big px-sell" id="pxSell"><span>SELL</span><b class="num" id="pxSellP"></b></button><button type="button" class="px-big px-buy" id="pxBuy"><span>BUY</span><b class="num" id="pxBuyP"></b></button></div><p class="hint px-prev" id="pxPrev"></p>
-        </div>
-        <div id="pxPos"></div><div id="pxStats"></div>
-        <div class="actions"><button type="button" class="btn small" id="pxSave">💾 Save session</button><span class="hint px-saved" id="pxSaved"></span><button type="button" class="btn small" id="pxNote">Save results to Notes</button><button type="button" class="btn small" id="pxCsv">Download trades (CSV)</button><button type="button" class="btn small danger" id="pxReset">New session</button></div>
-      </div></section>
+    <section class="panel"><div class="panel-head"><h2>🎯 Practice trading</h2><span class="label">Now on its own screen</span></div>
+      <p class="hint" style="margin:0 0 10px">Practice trading has moved to <b>Backtest</b>, with daily challenges, your practice streak and levels.</p>
+      <div class="actions"><button type="button" class="btn small primary" data-go-bt>Open Backtest</button></div></section>
     <section class="panel"><div class="panel-head"><h2>Planned vs actual</h2><span class="label">${planned.length} trades with a plan</span></div>
       ${pva ? `<div class="kgrid">${k("Entry slippage", pva.slip == null ? "—" : (pva.slip > 0 ? "+" : "") + pva.slip.toFixed(2) + "R", pva.slip > .1 ? "neg" : "", "Positive means you entered late")}${k("Stops widened", String(pva.widened), pva.widened ? "neg" : "", "Stop moved further than planned")}${k("Exited before target", pva.tgtN ? `${pva.early} / ${pva.tgtN}` : "—", "", "Winning trades closed early")}${k("Trades planned", String(pva.n))}</div>`
         : `<p class="hint" style="margin:0">Add your planned entry, stop and target under More details when you log a trade, then compare them with what you actually did.</p>`}</section>
@@ -5276,7 +5361,7 @@ function renderElite(){
   $("#rpLbl").onclick = e => { replay.labels = replay.labels === false; e.currentTarget.setAttribute("aria-pressed", String(replay.labels !== false)); drawReplay(); };
   $("#rpLbl").setAttribute("aria-pressed", String(replay.labels !== false));
   $("#rpHow").onclick = openCandleGuide;
-  bindPractice();
+  host.querySelectorAll("[data-go-bt]").forEach(b => b.onclick = () => setView("backtest"));
   $("#rpSave").onclick = () => saveReplay();
   renderSavedReplays();
   $("#rpShift").onchange = e => { replay.shift = e.target.value === "auto" ? "auto" : (+e.target.value || 0); if (!replay.base?.length) return; const last = replay.shownKey; replay.candles = resample(rpSource(), replay.tf); if (replay.started) replay.atKey = last; drawReplay(); };
